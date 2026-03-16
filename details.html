@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Details</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadDetails()">
+
+<header>
+<nav>
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="cart.html">Cart</a>
+</nav>
+</header>
+
+<section class="products">
+
+<div id="detailBox"></div>
+
+<br>
+Qty <input type="number" id="qty" value="1">
+<br><br>
+
+<button onclick="addCart()">Add to Cart</button>
+<button onclick="buyNow()">Buy Now</button>
+
+</section>
+
+<!-- ⭐ FULL ZOOM -->
+<div id="preview" class="preview">
+<img id="previewImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
